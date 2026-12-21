@@ -26,3 +26,13 @@ artifacts:
   primary_10d: "dist/endoxyla-cinereus-pbr.10d"
   gtop_q42: "dist/endoxyla-cinereus-gtop.q42"
   lore_q42: "dist/taxon.q42"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:4ab85fcce801ee8040317f5a3181f7cc576482cff1b2d8fcad075ed2851d6d4c"
+  pre_upgrade_sha256: "4ab85fcce801ee8040317f5a3181f7cc576482cff1b2d8fcad075ed2851d6d4c"
