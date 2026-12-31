@@ -1,7 +1,13 @@
-@prefix bio: <https://ecopunk.org/ontology/biosphere#> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix q42: <https://ns.civics.au/schema/q42#> .
+@prefix taxon: <https://ns.civics.au/entity/taxa/> .
 
-<https://ecopunk.org/entity/taxa/endoxyla-cinereus> a bio:HexapodInsect ;
-    rdfs:label "Giant Wood Moth" ;
-    bio:primaryGeometry "dist/endoxyla-cinereus-pbr.10d" ;
-    bio:actuation "source/actuation.vibe" .
+taxon:endoxyla-cinereus-package
+    a dcat:Dataset, q42:PackageIndex ;
+    dct:title "Endoxyla cinereus Tepper Package Index"@en ;
+    dct:subject taxon:endoxyla-cinereus ;
+    q42:bundlePath "dist/endoxyla-cinereus.hmc" ;
+    q42:primaryContainer "dist/endoxyla-cinereus-pbr.10d" ;
+    q42:impostorAtlas "dist/endoxyla-cinereus.impo" ;
+    q42:humanReviewStatus "PENDING_HUMAN_REVIEW" .

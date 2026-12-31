@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 132992,
-    "path": "\\\\?\\C:\\github\\eco-intent\\endoxyla-cinereus\\dist\\endoxyla-cinereus.10d",
+    "path": "\\/?/<workspace>/eco-intent/endoxyla-cinereus/dist/endoxyla-cinereus.10d",
     "sha256": "6d2221af37129dbb694924e33744dbd331ef74654993fb72841b3b90fdd139ad"
   },
   "textures": {
