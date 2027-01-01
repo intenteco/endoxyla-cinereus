@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 132992,
-    "path": "\\/?/<workspace>/eco-intent/endoxyla-cinereus/dist/endoxyla-cinereus.10d",
-    "sha256": "6d2221af37129dbb694924e33744dbd331ef74654993fb72841b3b90fdd139ad"
+    "bytes": 146624,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\endoxyla-cinereus\\subd\\export\\endoxyla-cinereus-pbr.10d",
+    "sha256": "bf18e9b6693dab9c7864d97ea864b899c4e04c5ac61f2c379f2eaf157f1609f9"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 174556,
+      "bytes": 4809282,
       "camera_distance_applied": 0.3143868148326874,
       "camera_distance_requested": 0.3143868148326874,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "c4543d867ff6d5193b3338d0ec5789de00a00b9f05f96963ee9d546d2f7dfc0d",
+      "sha256": "7e98b94ab048ade9caec885a6769265306f96ad4cd0136828952f32feeb56002",
       "width": 2048
     },
     {
-      "bytes": 135172,
+      "bytes": 4747702,
       "camera_distance_applied": 0.3143868148326874,
       "camera_distance_requested": 0.3143868148326874,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "737feb9894b094f6d1fdd6b52d9d8096be0b06a8f28d78b7d14b8f22fed4ca21",
+      "sha256": "e608a2b22154a705f54b660d789e6252605925f9973d8ac51559da9944428ef5",
       "width": 2048
     },
     {
-      "bytes": 173100,
+      "bytes": 4767924,
       "camera_distance_applied": 0.3143868148326874,
       "camera_distance_requested": 0.3143868148326874,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "c4062519c03bcfb9c572c89c97a6e7ba74d56f97e372255d95a403d90351d0c7",
+      "sha256": "e0f42c02a98c6bc525408779b11bb1787a1bd6c00f07e715dadcdcd93a24606f",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-16",
-  "slug": "endoxyla-cinereus",
-  "inspected_by_generator": false
+  ]
 }
