@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1386240,
-    "path": "\\\\?\\C:\\github\\eco-intent\\endoxyla-cinereus\\dist\\endoxyla-cinereus-pbr.10d",
+    "path": "endoxyla-cinereus/dist/endoxyla-cinereus-pbr.10d",
     "sha256": "15ea10825f3b8a63d307d1122c3d95361ae9efe2e73d0547ec535fb1de7f2a70"
   },
   "textures": {
     "asset_key": "outputs/endoxyla-cinereus-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\endoxyla-cinereus\\dist\\endoxyla-cinereus.hmc",
+    "hmc_path": "endoxyla-cinereus/dist/endoxyla-cinereus.hmc",
     "hmc_sha256": "10787ea7c47319b60e043bcc64a7bf06be54c3d538b20ec52bb7f700fcc3cdde",
     "requested": 2,
     "resident": 2
